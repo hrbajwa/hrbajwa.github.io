@@ -273,3 +273,48 @@ h2{color:#111}h2 em{color:#545454}
 .ref-link-separator{display:inline-block;margin:0 9px;border-left:1px solid #aaa;height:12px;vertical-align:middle;}
 @media(max-width:650px){.learning-infographic{margin-top:30px;}.learning-infographic-heading{display:block;}.learning-infographic .figure-cue{display:block;margin-top:12px;}.figure-open img{max-height:500px;}.figure-zoom-label{bottom:9px;right:9px;font-size:11px;padding:9px 12px;}.figure-lightbox{width:98vw;max-width:98vw;max-height:97vh;}.figure-lightbox-viewport{height:68vh;padding:5px;}.figure-lightbox-bottom{align-items:start;flex-direction:column;}.figure-lightbox-bottom div{justify-content:start;}.ref-link-separator{margin:0 6px;}}
 @media(prefers-reduced-motion:reduce){.figure-open img{transition:none;}}
+
+
+/* 2026 academic refresh — quiet black/white, compact portrait, text-only expertise and skills. */
+:root{--ink:#242424;--ink-dark:#151515;--sage:#535353;--accent:#aeaeae;--cream:#fafafa;--cloud:#f2f2f2;--line:#dedede}
+.site-header{background:rgba(250,250,250,.97)}
+.hero{background:#101010;color:#f5f5f5}
+.hero::before{display:none}
+.hero-layout{grid-template-columns:minmax(0,1.28fr) minmax(240px,.72fr);padding:76px 0 65px;gap:clamp(28px,5vw,70px)}
+.hero h1{color:#fff;font-size:clamp(48px,5vw,75px)}
+.hero h1 em{color:#d8d8d8}
+.hero .eyebrow{color:#bdbdbd}.hero .small-asterisk{color:#bdbdbd}.hero .eyebrow-rule{background:#777}
+.hero .hero-role{color:#dedede}.hero .role-dot{background:#bababa}
+.hero .hero-description{color:#c6c6c6;max-width:560px;line-height:1.8}
+.hero-actions .button{border-radius:6px;padding:15px 20px;gap:14px}
+.hero-actions .button.primary{background:#fff;color:#151515}
+.hero-actions .button.primary:hover{background:#dcdcdc}
+.hero-actions .button.secondary{border:1px solid #919191;background:transparent;color:#fff}
+.hero-actions .button.secondary:hover{background:#292929}
+.hero .hero-appointment{margin-top:42px;border-top:1px solid #404040;padding-top:18px}
+.hero .hero-appointment b{color:#eeeeee;font-weight:650;line-height:1.65}
+.hero .appointment-mark{background:#303030;border-color:#747474}
+.hero .appointment-mark::before{color:#bfbfbf}
+.hero-visual{min-height:0;height:365px;width:min(100%,300px);justify-self:center}
+.portrait-frame{inset:0;margin:0;background:#272727;border-radius:6px;box-shadow:none}
+.portrait-frame::after{display:none}
+.portrait-frame img{object-fit:cover;object-position:center 38%;filter:grayscale(1);}
+.hero-foot{color:#b2b2b2}
+.site-nav .nav-cta{border-radius:6px}
+.expertise-section{background:#f7f7f7}
+.expertise-list,.skills-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 42px;border-top:1px solid #d0d0d0}
+.expertise-item,.skills-item{display:flex;gap:18px;align-items:baseline;padding:24px 4px;border-bottom:1px solid #d0d0d0}
+.item-no{flex:0 0 29px;color:#838383;font-size:11px;font-weight:700;letter-spacing:.08em}
+.expertise-item h3,.skills-item h3{margin:0;color:#202020;font:600 clamp(18px,1.65vw,23px)/1.35 var(--serif)}
+.skills-section{background:#fff}
+.skills-item{padding:20px 4px}
+.skills-item h3{font-size:clamp(16px,1.38vw,19px);font-weight:500}
+.collaboration-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 25px;margin:-3px 0 39px;max-width:1040px}
+.collaboration-areas span{border-top:1px solid #666;padding:14px 1px;color:#ededed;font-size:13px;line-height:1.55}
+.button,.form-submit,.learning-button,.learn-end a.button{border-radius:6px}
+@media(max-width:1060px){.site-nav{gap:clamp(10px,1.7vw,26px)}.site-nav a{font-size:11px}}
+@media(max-width:960px){.hero-layout{grid-template-columns:1fr .74fr;gap:25px}.hero h1{white-space:normal}.hero-visual{height:330px;width:260px}}
+@media(max-width:800px){.hero-layout{grid-template-columns:1fr;gap:32px;padding:58px 0 35px}.hero-visual{height:310px;width:250px;justify-self:start}.expertise-list,.skills-list{gap:0 22px}.collaboration-areas{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hero h1{font-size:clamp(43px,10vw,63px)}.hero-visual{height:280px;width:225px;justify-self:center}.hero-appointment{margin-top:35px}.expertise-list,.skills-list,.collaboration-areas{grid-template-columns:1fr}.expertise-item,.skills-item{padding:17px 2px}.expertise-item h3{font-size:19px}.hero-foot{gap:8px;flex-wrap:wrap}.hero-role{line-height:1.6}.hero-actions{gap:9px}}
+/* Keep the hero simple: no oversized decorative background rings. */
+.hero::after{display:none}
